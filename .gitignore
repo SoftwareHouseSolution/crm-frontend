@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# keep the example of the environment variables (no real values in it)
+!.env.example
+
+# editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
