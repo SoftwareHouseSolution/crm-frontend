@@ -1,0 +1,313 @@
+{
+  "app": {
+    "name": "CRM"
+  },
+  "common": {
+    "name": "Name",
+    "nameEn": "Name in English",
+    "nameAr": "Name in Arabic",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "shown": "Shown",
+    "hidden": "Hidden",
+    "yes": "Yes",
+    "no": "No",
+    "none": "None",
+    "choose": "Choose…",
+    "save": "Save",
+    "saving": "Saving…",
+    "cancel": "Cancel",
+    "close": "Close",
+    "allStatuses": "All statuses",
+    "noMatchTitle": "Nothing matches",
+    "noMatchHint": "Change the search or the filters.",
+    "range": "{from}–{to} of {count}",
+    "previous": "Previous page",
+    "next": "Next page"
+  },
+  "states": {
+    "loading": "Loading",
+    "error": "This could not be loaded.",
+    "retry": "Try again",
+    "noPermissionTitle": "You don't have access to this page",
+    "noPermissionHint": "Ask your company's administrator to add it to your role."
+  },
+  "errors": {
+    "required": "This field is required.",
+    "blank": "This field is required.",
+    "null": "This field is required.",
+    "invalid": "This value is not valid.",
+    "duplicate": "This value is already used.",
+    "unknown_field": "The form sent a field the server does not know.",
+    "does_not_exist": "This choice no longer exists.",
+    "inactive": "This choice is hidden. Choose another one.",
+    "invalid_phone": "Enter a valid phone number.",
+    "branch_mismatch": "This department belongs to another branch.",
+    "max_length": "This value is too long.",
+    "max_digits": "This number has too many digits.",
+    "max_decimal_places": "This number has too many decimals.",
+    "max_whole_digits": "This number is too large.",
+    "invalid_choice": "Choose one of the options.",
+    "unknown_flag": "This list has no such setting.",
+    "unknown_action": "One of the permissions does not exist.",
+    "scope_required": "Choose a data scope for each permission that has one.",
+    "scope_not_allowed": "One of the permissions has a data scope it does not take.",
+    "wrong_password": "The current password is wrong.",
+    "password_too_short": "The password is too short. Use at least 8 characters.",
+    "password_too_common": "This password is too common.",
+    "password_entirely_numeric": "The password cannot be only digits.",
+    "password_too_similar": "The password is too close to your username or name.",
+    "login_failed": "The username or password is wrong.",
+    "locked": "Too many failed attempts. Try again later.",
+    "not_authenticated": "Your session has ended. Sign in again.",
+    "permission_denied": "You don't have permission to do this.",
+    "no_active_company": "Choose a company first.",
+    "not_found": "This record no longer exists.",
+    "network": "The server could not be reached. Check your connection and try again.",
+    "incorrect_type": "This value has the wrong type.",
+    "min_value": "This number is too small.",
+    "max_value": "This number is too large.",
+    "unexpected": "Something went wrong. Try again."
+  },
+  "login": {
+    "title": "Sign in",
+    "hint": "Use the username and password your company gave you.",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Sign in",
+    "signingIn": "Signing in…",
+    "forgot": "Forgot your password? Ask your company's administrator to set a new one.",
+    "panelTitle": "Customers, follow-ups and sales, in one place.",
+    "panelHint": "In Arabic and English, for every branch of your company."
+  },
+  "chooseCompany": {
+    "title": "Choose a company",
+    "hint": "Your account belongs to several companies. You can switch later from the top bar.",
+    "noneTitle": "No company yet",
+    "noneHint": "Your account is not part of any company. Ask an administrator to add you."
+  },
+  "shell": {
+    "companies": "Your companies",
+    "switchCompany": "Switch company",
+    "language": "Change the language",
+    "account": "Your account",
+    "changePassword": "Change password",
+    "logOut": "Sign out",
+    "reload": "Reload",
+    "unavailableTitle": "The CRM is not available",
+    "unavailableHint": "The server could not be reached. Try again in a moment.",
+    "noCompanyTitle": "No company yet",
+    "noCompanyHint": "Your account is not part of any company. Ask an administrator to add you."
+  },
+  "nav": {
+    "label": "Main menu",
+    "home": "Home",
+    "branches": "Branches",
+    "users": "Users",
+    "roles": "Roles",
+    "lookups": "Lists and menus",
+    "staff": "Staff",
+    "products": "Products"
+  },
+  "home": {
+    "title": "Welcome, {name}",
+    "hint": "Customer search and the pipeline come next. For now, set up your company here.",
+    "setup": "Company set-up",
+    "nothing": "Your role has no pages yet. Ask your company's administrator to add some.",
+    "about": {
+      "branches": "Where your company works",
+      "users": "Who signs in",
+      "roles": "What each role may do",
+      "lookups": "The choices in your forms",
+      "staff": "Salespeople, drivers and employees",
+      "products": "What you sell"
+    }
+  },
+  "password": {
+    "title": "Change password",
+    "hint": "Use at least 8 characters that are not only digits.",
+    "current": "Current password",
+    "new": "New password",
+    "repeat": "Repeat the new password",
+    "mismatch": "The two new passwords are different.",
+    "submit": "Change password",
+    "changed": "Password changed"
+  },
+  "branches": {
+    "title": "Branches",
+    "hint": "A branch is deactivated, never deleted, so its old records keep it.",
+    "add": "Add branch",
+    "edit": "Edit branch",
+    "sheetHint": "The code is short and unique, for example CAI1.",
+    "code": "Code",
+    "activeHint": "An inactive branch stays on old records but cannot be chosen.",
+    "saved": "Branch saved",
+    "emptyTitle": "No branches yet",
+    "emptyHint": "Add your first branch to place staff and customers in it."
+  },
+  "users": {
+    "title": "Users",
+    "blockedTitle": "Adding users is not available yet",
+    "blockedHint": "Who may add users and assign their roles, and how a person with an account in another company joins yours, are still being decided."
+  },
+  "roles": {
+    "title": "Roles",
+    "hint": "A role is a set of permissions. Each person gets one role in each company.",
+    "add": "Add role",
+    "edit": "Edit role",
+    "sheetHint": "Choose what people with this role may do.",
+    "permissionCount": "Permissions",
+    "archived": "Archived",
+    "activeHint": "An archived role grants nothing to the people who have it.",
+    "permissions": "Permissions",
+    "permissionsHint": "Some permissions also have a data scope: their own records, their team's, their branch's or all.",
+    "saved": "Role saved",
+    "emptyTitle": "No roles yet",
+    "emptyHint": "Add a role, then choose its permissions.",
+    "scopes": {
+      "own": "Own",
+      "team": "Team",
+      "branch": "Branch",
+      "all": "All"
+    }
+  },
+  "actions": {
+    "areas": {
+      "Administration": "Administration"
+    },
+    "branches": {
+      "view": "See the branches",
+      "manage": "Add and edit branches"
+    },
+    "roles": {
+      "view": "See the roles and their permissions",
+      "manage": "Add and edit roles and their permissions"
+    },
+    "audit": {
+      "view": "See the change log"
+    },
+    "lookups": {
+      "view": "See the lists and menus",
+      "manage": "Add, rename, hide and reorder list values"
+    },
+    "staff": {
+      "view": "See the staff and departments",
+      "manage": "Add and edit staff and departments"
+    },
+    "catalog": {
+      "view": "See the product groups and products",
+      "manage": "Add, edit and hide product groups and products"
+    }
+  },
+  "lookups": {
+    "title": "Lists and menus",
+    "hint": "The choices people pick from in forms. A value is hidden, never deleted, and keeps its name on old records.",
+    "lists": "Lists",
+    "add": "Add value",
+    "edit": "Edit value",
+    "sheetHint": "Give the value a name in both languages.",
+    "underParent": "Each value belongs to a {parent}.",
+    "code": "Code",
+    "codeHint": "Optional. Letters, digits, hyphens and underscores. It cannot be changed later.",
+    "codeFixed": "The code cannot be changed.",
+    "order": "Order",
+    "orderHint": "Lower numbers come first in the list.",
+    "shown": "Shown",
+    "hidden": "Hidden",
+    "hiddenHint": "A hidden value stays on old records but cannot be chosen.",
+    "saved": "Value saved",
+    "emptyTitle": "No values yet",
+    "emptyHint": "Add the first value of this list."
+  },
+  "lookupAreas": {
+    "Parties": "Customers",
+    "Interactions": "Follow-ups"
+  },
+  "lookupTypes": {
+    "opportunity_type": "Opportunity type",
+    "channel": "Channel",
+    "sub_channel": "Sub-channel",
+    "main_inquiry": "Main inquiry",
+    "sub_inquiry": "Sub-inquiry",
+    "product_type": "Product type",
+    "call_status": "Call status"
+  },
+  "lookupFlags": {
+    "shows_product": "Asks for the product"
+  },
+  "staff": {
+    "title": "Staff",
+    "hint": "The people who own customers or handle complaints. A person is deactivated, never deleted.",
+    "people": "People",
+    "departments": "Departments",
+    "add": "Add person",
+    "edit": "Edit person",
+    "sheetHint": "An employee belongs to a department and works in its branch.",
+    "search": "Search by name, phone or e-mail",
+    "allKinds": "All kinds",
+    "kind": "Kind",
+    "kinds": {
+      "sales": "Sales",
+      "driver": "Driver",
+      "employee": "Employee"
+    },
+    "branch": "Branch",
+    "department": "Department",
+    "departmentHint": "Required for an employee.",
+    "phone": "Phone",
+    "phoneHint": "A number without a country code is read in your company's country.",
+    "email": "E-mail",
+    "startDate": "Start date",
+    "note": "Note",
+    "login": "Login",
+    "noLogin": "No login linked",
+    "loginHint": "Linking a login comes with the users screen.",
+    "activeHint": "An inactive person stays on old records but cannot be chosen.",
+    "saved": "Person saved",
+    "emptyTitle": "No staff yet",
+    "emptyHint": "Add the salespeople, drivers and employees of your company.",
+    "addDepartment": "Add department",
+    "editDepartment": "Edit department",
+    "departmentSaved": "Department saved",
+    "noDepartmentsTitle": "No departments yet",
+    "noDepartmentsHint": "Departments group employees, for example Support or Accounts."
+  },
+  "products": {
+    "title": "Products",
+    "hint": "What you sell. A product is hidden, never deleted, so old orders keep it.",
+    "products": "Products",
+    "groups": "Groups",
+    "allGroups": "All groups",
+    "addGroup": "Add group",
+    "editGroup": "Edit group",
+    "editGroupNamed": "Edit {name}",
+    "groupSaved": "Group saved",
+    "groupHiddenHint": "A hidden group cannot take new products.",
+    "noGroupsTitle": "Add your first product group",
+    "noGroupsHint": "Groups organise products, for example Bars or Coins.",
+    "add": "Add product",
+    "edit": "Edit product",
+    "sheetHint": "Every field is required.",
+    "search": "Search by code or name",
+    "allMetals": "All metals",
+    "code": "Code",
+    "codeHint": "Your own item code. It must be unique in your company.",
+    "group": "Group",
+    "metal": "Metal",
+    "metals": {
+      "gold": "Gold",
+      "silver": "Silver"
+    },
+    "karat": "Karat",
+    "weight": "Weight (g)",
+    "weightHint": "Up to 3 decimals.",
+    "costMaking": "Cost making charge per gram",
+    "sellingMaking": "Selling making charge per gram",
+    "makingHint": "Prices are calculated by the server from these charges when quotations come.",
+    "hiddenHint": "A hidden product stays on old records but cannot be chosen.",
+    "saved": "Product saved",
+    "emptyTitle": "No products yet",
+    "emptyHint": "Add a product to this group."
+  }
+}

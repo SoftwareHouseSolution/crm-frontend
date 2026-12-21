@@ -1,19 +1,100 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-/* Phase 0 base. The design tokens from the Figma file (colours, type, radii) arrive with the
-   app shell in Phase 2. */
-:root {
-  --background: #ffffff;
-  --foreground: #18181b;
-}
+/* The components carry dark: classes. There is no dark theme yet (Q-42), so dark: applies only
+   inside an element with the "dark" class, never because of the system setting. */
+@custom-variant dark (&:is(.dark *));
+
+/* Design tokens from the Figma file "CRM SaaS – UI", v4 "Neutral flat style" (UI_PLAN A-02):
+   zinc neutrals, a black brand colour (replaceable by a company colour later), colour only for
+   status, flat surfaces with thin borders, radii 4 / 6 / 8 / 12.
+   Light theme only: whether a dark theme is needed is open (Q-42). */
 
 @theme inline {
+  --font-sans: var(--font-latin), var(--font-arabic), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-sans);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 12px;
+  --radius-3xl: 12px;
+  --radius-4xl: 12px;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: ui-sans-serif, system-ui, sans-serif;
+:root {
+  --radius: 8px;
+  --background: #fafafa; /* zinc 50: the page */
+  --foreground: #18181b; /* zinc 900 */
+  --card: #ffffff;
+  --card-foreground: #18181b;
+  --popover: #ffffff;
+  --popover-foreground: #18181b;
+  --primary: #18181b; /* the brand colour: black */
+  --primary-foreground: #ffffff;
+  --secondary: #f4f4f5; /* zinc 100 */
+  --secondary-foreground: #18181b;
+  --muted: #f4f4f5;
+  --muted-foreground: #71717a; /* zinc 500 */
+  --accent: #f4f4f5;
+  --accent-foreground: #18181b;
+  --destructive: #dc2626; /* red 600 */
+  --border: #e4e4e7; /* zinc 200 */
+  --input: #e4e4e7;
+  --ring: #2563eb; /* blue 600: the focus ring */
+  --success: #16a34a; /* green 600 */
+  --warning: #d97706; /* amber 600 */
+  --info: #2563eb; /* blue 600 */
+  --sidebar: #ffffff;
+  --sidebar-foreground: #52525b; /* zinc 600 */
+  --sidebar-primary: #18181b;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f4f4f5;
+  --sidebar-accent-foreground: #18181b;
+  --sidebar-border: #e4e4e7;
+  --sidebar-ring: #2563eb;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
 }

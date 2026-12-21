@@ -16,7 +16,11 @@ npm ci
 npm run dev                         # http://localhost:3000
 ```
 
-The home page shows whether the API and the database are up. Requests to `/api/*` are forwarded to the backend at `http://localhost:8000`. If the backend runs somewhere else, copy `.env.example` to `.env.local` and set `BACKEND_ORIGIN`.
+Sign in at http://localhost:3000. For a local company to try, run the backend's `seed_demo` command (see its README).
+
+The interface is in English (`/en`) and Arabic (`/ar`, right to left). Texts live in `src/messages/en.json` and `src/messages/ar.json`; both files must have the same keys. Errors from the API are translated by their code, under `errors`.
+
+Requests to `/api/*` are forwarded to the backend at `http://localhost:8000`. If the backend runs somewhere else, copy `.env.example` to `.env.local` and set `BACKEND_ORIGIN`.
 
 ## Checks
 
